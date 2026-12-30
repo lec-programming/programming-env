@@ -4,7 +4,7 @@
   "configurations": [
     {
       "name": "container",
-      "includePath": ["${fileDirname}", "${workspaceFolder}/src"],
+      "includePath": ["${workspaceFolder}/src"],
       "compilerPath": "/usr/bin/gcc",
       "cStandard": "c17"
     }
