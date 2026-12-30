@@ -1,0 +1,22 @@
+{
+  // C/C++ 확장의 ▶ 버튼을 끈다. ▶가 둘이면 헷갈리고, 그 버튼은 Makefile을
+  // 거치지 않는다. 실행은 아래 Code Runner의 ▶ 버튼 하나로 통일한다.
+  "C_Cpp.debugShortcut": false,
+
+  // Code Runner: 편집기 오른쪽 위 ▶ 버튼으로 열려 있는 파일을 실행한다.
+  // Makefile의 `%.out` 규칙을 거쳐 터미널의 make와 똑같이 빌드한다.
+  "code-runner.executorMap": {
+    "c": "cd $dir && make -s -f $workspaceRoot/Makefile $fileNameWithoutExt.out && ./$fileNameWithoutExt.out"
+  },
+  // 터미널에서 돌린다. 출력 패널은 입력을 못 받아 scanf가 멈춘다.
+  "code-runner.runInTerminal": true,
+  "code-runner.saveFileBeforeRun": true,
+  "code-runner.clearPreviousOutput": true,
+  // 코드 일부를 선택한 채 눌러도 파일 전체를 실행한다.
+  "code-runner.ignoreSelection": true,
+
+  "files.insertFinalNewline": true,
+  "files.trimTrailingWhitespace": true,
+  "files.eol": "\n",
+  "[c]": { "editor.tabSize": 4, "editor.insertSpaces": true }
+}

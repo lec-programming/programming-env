@@ -1,0 +1,27 @@
+{
+  // F5로 디버깅할 때 쓰는 구성. 열려 있는 .c 파일을 빌드해 그대로 디버깅한다.
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C 디버그 (현재 파일)",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${fileDirname}/${fileBasenameNoExtension}.out",
+      "args": [],
+      "stopAtEntry": false,
+      "cwd": "${fileDirname}",
+      "environment": [],
+      "externalConsole": false,
+      "MIMode": "gdb",
+      "miDebuggerPath": "/usr/bin/gdb",
+      "preLaunchTask": "build (현재 파일)",
+      "setupCommands": [
+        {
+          "description": "gdb의 구조체 보기 좋게 출력",
+          "text": "-enable-pretty-printing",
+          "ignoreFailures": true
+        }
+      ]
+    }
+  ]
+}

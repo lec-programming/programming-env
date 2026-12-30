@@ -1,0 +1,8 @@
+{
+  // 이 저장소를 열었을 때 VS Code가 권하는 확장.
+  // Codespaces에서는 devcontainer.json이 자동으로 설치한다.
+  "recommendations": [
+    "ms-vscode.cpptools",
+    "formulahendry.code-runner"
+  ]
+}
