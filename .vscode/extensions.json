@@ -4,5 +4,10 @@
   "recommendations": [
     "ms-vscode.cpptools",
     "formulahendry.code-runner"
+  ],
+  // VS Code는 .c 파일을 열면 C/C++ 확장이 있어도 Extension Pack을 또 권한다.
+  // CMake 도구까지 딸려 오는데 이 수업에서는 쓰지 않으므로 묻지 않게 한다.
+  "unwantedRecommendations": [
+    "ms-vscode.cpptools-extension-pack"
   ]
 }
