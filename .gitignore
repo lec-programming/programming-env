@@ -1,0 +1,13 @@
+# 컴파일 산출물
+# 실행 파일은 `*.out`으로 만드는 규약을 쓴다 (README 참고).
+# 컨테이너에서 만든 Linux 실행 파일이라 macOS나 Windows에서는 돌지 않는다.
+*.out
+*.o
+
+# os / editor
+# .vscode/는 무시하지 않는다. 실행·디버그 설정을 저장소가 함께 나눠 준다.
+.DS_Store
+Thumbs.db
+.idea/
+*.swp
+*~
