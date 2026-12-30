@@ -1,0 +1,12 @@
+{
+  // 편집기가 컨테이너의 gcc와 같은 기준(C17)으로 코드를 읽게 한다.
+  "version": 4,
+  "configurations": [
+    {
+      "name": "container",
+      "includePath": ["${fileDirname}", "${workspaceFolder}/src"],
+      "compilerPath": "/usr/bin/gcc",
+      "cStandard": "c17"
+    }
+  ]
+}
